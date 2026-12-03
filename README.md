@@ -1,93 +1,40 @@
 # Jay Consejo
 
-> **Full-Stack AI-First Builder · Taguig, PH**
-> I ship production AI, Web3, and voice-agent products end-to-end. Remote for US & AU teams.
+I build the systems small companies run on: finance and operations tools, AI features that follow written rules, and voice agents that take real calls.
 
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=5000&pause=2000&color=E8C97A&width=900&lines=%3E+building%3A+ALEX+%2B+ATHENA+%E2%80%94+a+self-hosted+AI+CTO+constellation+that+joins+my+meetings+and+ships+my+code" alt="building" />
-</p>
+Based in Taguig City, Philippines. I work with startups and small businesses in the US, Australia and the Philippines.
 
----
+Site: **[jayconsejo.com](https://jayconsejo.com)**. Case studies: [jayconsejo.com/work](https://jayconsejo.com/work). Email: [hello@jayconsejo.com](mailto:hello@jayconsejo.com).
 
-## 🛠 What I'm shipping right now
+## Client work
 
-| Project | What it is | Status |
-|---------|------------|--------|
-| **ALEX** | Self-hosted AI CTO running as a 5-entity agent constellation. Joins meetings, speaks in real-time over WebRTC, manages calendar + Slack + email, RAGs project state across active projects. Coordinates with ATHENA via a versioned correspondence vault. Operator inbox surfaces decisions, asks, and plain-English digests. | In flight |
-| **ATHENA** | Self-hosted multi-agent dev substrate — 18 specialized agents across Engineering, Marketing, Creative running an autonomous planner → coder → reviewer pipeline. Operates as a peer node in the ALEX constellation: receives sprint tickets, fires the cascade, opens PRs. First production sprint shipped in 7 sessions. | In flight |
-| **Murmura Studio** | AI-powered video production for YouTube creators. Automates the full content pipeline — research, scripting, voiceover, rendering, and publishing. | Live |
-| **Sofia** ([talk to her](https://jayconsejo.com)) | ElevenLabs voice agent on my homepage. Takes calls, qualifies leads, and books real meetings on my calendar. Dual-persona setup shares a prompt vault with the EA voice on Pipecat. | Live |
+Each one was built for a real business. Client names stay private; the case studies describe the work.
 
-## 🚢 Recent ships
+| System | What it does | Results |
+|---|---|---|
+| [**Resale Pricing Engine**](https://jayconsejo.com/work/resale-pricing-engine) | Pricing tool for a pre-loved resale retailer. Staff upload an item and photos; the system pulls comparable listings, grades condition from the images and recommends a price for review and approval. The pricing math is plain, tested code; the AI only describes the photos. | 1,066 items priced and signed off; 7¢ AI cost per item; built in 6 weeks |
+| [**E-commerce Finance & Ops OS**](https://jayconsejo.com/work/ecommerce-finance-os) | Finance and operations system for a Metro Manila D2C brand. Shopify orders land automatically, courier remittances reconcile against the cash book, and a double-entry ledger closes every month behind audit checks. | ₱1.44M of unbooked revenue found (138 orders); 7 months moved off spreadsheets; 3 monthly closes |
+| [**Embedded Operations & Automation**](https://jayconsejo.com/work/embedded-operations-automation) | Two weeks embedded as inventory lead at a US personal-care brand: a purchasing tool that shows its working, a support inbox that clears its own noise, and a knowledge base that answers only from approved articles. | 889 no-work tickets closed; 20/20 test answers from the knowledge base |
 
-| Project | What | Notable stack |
-|---------|------|---------------|
-| **Provly** | On-chain campaign verification platform on Base. Brands create campaigns, creators submit proof of social content, and rewards distributed via smart contracts with cryptographic verification. | `Solidity 0.8.27` · `Hardhat` · `OpenZeppelin v5` · `tRPC 11` · `Wagmi 2` · `SIWE` |
-| [**Decoded Daily News**](https://dailydecoded.news) | AI-personalized daily news digest for professionals. 40+ sources, multi-step AI summarization, role-personalized digests delivered via email and web at 6 AM daily. | `FastAPI` · `Vertex AI` · `Gemini` · `Groq` · `Claude Haiku` · `Supabase RLS` |
-| [**jayconsejo.com**](https://jayconsejo.com) | Personal portfolio and lead-intake surface. Full SEO infrastructure, ElevenLabs ConvAI voice agent, hardened web security headers (6 headers + SRI pin + AI-crawler blocklist + gitleaks + Dependabot). | `Next.js 16` · `React 19` · `Tailwind 4` · `shadcn/ui` · `Vercel` |
+## Products
 
-> Most of the code above lives in private repos for client reasons. Public demo repos coming soon — pinned here as they ship.
+- **[Sofia](https://jayconsejo.com/#contact)**: the voice assistant on my site. She takes the first call, learns what you're building and books a meeting on my calendar. Built on Amazon Nova Sonic with a relay I wrote.
+- **[sanaioke](https://sanaioke.com)** (live alpha): party karaoke with nothing to download. Guests scan a code, queue songs from their phones and get a score for every song.
+- **Project Omega** (in development): AI agents doing business work under rules the owner signs. Every action is checked against a written policy, spending has fuses, and every action lands in a log that can't be edited.
 
-## ⚙️ Stack I reach for
+## How I ship
 
-**Frontend**
-![Next.js](https://img.shields.io/badge/Next.js-000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn/ui-000?style=for-the-badge&logo=shadcnui&logoColor=white)
-![tRPC](https://img.shields.io/badge/tRPC-2596BE?style=for-the-badge&logo=trpc&logoColor=white)
+Every change goes through six stages with a gate each: plan, build, check, review, secure, release. Nothing reaches users until it passes.
 
-**Backend & data**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+- 1,802 unit tests in the pricing system
+- 50 reversible releases in two weeks
+- 0.00 trial balance after 7 months of books replayed
 
-**AI / agents / voice**
-![Anthropic](https://img.shields.io/badge/Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000?style=for-the-badge&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000?style=for-the-badge&logo=ollama&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FFD43B?style=for-the-badge&logoColor=black)
-![Pipecat](https://img.shields.io/badge/Pipecat-4B5563?style=for-the-badge&logoColor=white)
+## Stack
 
-**Web3**
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![Hardhat](https://img.shields.io/badge/Hardhat-FFF04D?style=for-the-badge&logoColor=black)
-![Base](https://img.shields.io/badge/Base-0052FF?style=for-the-badge&logoColor=white)
-![Wagmi](https://img.shields.io/badge/Wagmi-1C1B1F?style=for-the-badge&logoColor=white)
-![Viem](https://img.shields.io/badge/Viem-FFE01B?style=for-the-badge&logoColor=black)
+- **Systems:** TypeScript, Next.js, React, Python, FastAPI
+- **AI and voice:** Anthropic, Vercel AI SDK, Amazon Nova Sonic, fallback between models, agents with spend caps
+- **Finance and ops:** Google Sheets and Apps Script, Shopify APIs, double-entry books
+- **Infrastructure:** Cloudflare Workers, D1 and R2, Vercel, Railway, Supabase, PostgreSQL, Playwright, Docker
 
-**Infra & ops**
-![Vercel](https://img.shields.io/badge/Vercel-000?style=for-the-badge&logo=vercel&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-000?style=for-the-badge&logo=tailscale&logoColor=white)
-
-## 📊 GitHub signal
-
-<p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jay-consejo&theme=tokyonight&hide_border=true&title_color=e8c97a&include_all_commits=true&count_private=true&show_icons=true" alt="jay-consejo · stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jay-consejo&layout=compact&theme=tokyonight&hide_border=true&title_color=e8c97a&size_weight=0.5&count_weight=0.5" alt="most-used languages" />
-</p>
-
-## 🌐 Where else to find me
-
-- [jayconsejo.com](https://jayconsejo.com) — case studies, notes, and how I ship
-
-<sub>More channels (X, LinkedIn, writing) will be added here as they go live.</sub>
-
-## 📞 Currently open to 2–3 engagements
-
-If you need a **shipped** AI feature — agent, RAG, voice, Web3 — in 2–3 weeks, not an endless discovery phase, let's talk. Remote for US & AU teams.
-
-[**Book a 15-min call with Sofia →**](https://jayconsejo.com)
-
----
-
-<sub>Based in Taguig City, PH 🇵🇭</sub>
+Most of my work lives in private client repositories. To talk about a project, [call Sofia](https://jayconsejo.com/#contact) or email [hello@jayconsejo.com](mailto:hello@jayconsejo.com).
